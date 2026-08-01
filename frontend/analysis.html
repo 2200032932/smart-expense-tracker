@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Expense Analysis</title>
+
+<link rel="stylesheet" href="/static/analysis.css">
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1>Expense Analysis Dashboard</h1>
+
+    <button id="backBtn">
+        ← Back to Expenses
+    </button>
+
+    <div class="card">
+
+        <h2>Total Expenses</h2>
+
+        <h1 id="totalExpense">₹0</h1>
+
+    </div>
+
+    <div class="card">
+
+        <h2>Category Wise Expenses</h2>
+
+        <table id="categoryTable">
+
+            <thead>
+
+                <tr>
+                    <th>Category</th>
+                    <th>Total</th>
+                </tr>
+
+            </thead>
+
+            <tbody>
+
+            </tbody>
+
+        </table>
+
+    </div>
+
+    <div class="card">
+
+        <canvas id="expenseChart"></canvas>
+
+    </div>
+
+</div>
+
+<script src="/static/analysis.js"></script>
+
+</body>
+</html>
