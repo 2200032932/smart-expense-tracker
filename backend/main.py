@@ -1,6 +1,7 @@
 from fastapi import FastAPI, HTTPException
 from fastapi.middleware.cors import CORSMiddleware
 from pydantic import BaseModel, Field
+from pathlib import Path
 from datetime import date
 import json
 import os
@@ -16,10 +17,10 @@ app = FastAPI(
 
 )
 
-templates = Jinja2Templates(directory="../frontend")
-print(type(templates))
-print(templates)
-app.mount("/static", StaticFiles(directory="../frontend/static"), name="static")
+BASE_DIR = Path(__file__).resolve().parent.parent
+templates = Jinja2Templates(directory=BASE_DIR / "frontend")
+
+app.mount("/static", StaticFiles(directory=BASE_DIR / "frontend" / "static"), name="static")
 
 
 # Allow our separate frontend to communicate with backend
