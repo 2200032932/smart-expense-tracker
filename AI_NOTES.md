@@ -2,7 +2,9 @@
 
 ## Project Overview
 
-Smart Expense Tracker is a FastAPI-based expense management application developed with AI assistance for debugging, optimization, and documentation support.
+Smart Expense Tracker is a FastAPI-based expense management application that allows users to add, view, update, delete, filter, and analyze expenses.
+
+AI tools were used as development assistants for debugging, documentation, testing support, and code improvement.
 
 ---
 
@@ -10,53 +12,112 @@ Smart Expense Tracker is a FastAPI-based expense management application develope
 
 ## 1. Backend Development
 
+### AI-generated / AI-assisted parts:
+
 AI assistance was used for:
 
-- Reviewing FastAPI project structure
-- Improving API endpoint organization
-- Debugging routing issues
-- Fixing static file serving paths
-- Improving deployment configuration
+- Suggesting the initial FastAPI project structure
+- Reviewing API endpoint organization
+- Suggesting REST API design patterns
+- Helping implement JSON file-based storage logic
+- Improving code readability and organization
+
+### My implementation and changes:
+
+I personally:
+
+- Designed the final project structure
+- Implemented the expense data handling logic
+- Created and modified API routes
+- Integrated frontend pages with FastAPI
+- Decided the final application flow and features
 
 ---
 
-## 2. Deployment Debugging
+# 2. Deployment and Debugging
 
-During deployment, AI assistance helped identify and solve:
+AI assistance was used while deploying the application on Render.
 
-- Incorrect frontend directory paths
-- Template loading issues
-- Static file mounting problems
-- Render deployment configuration
+Problems identified with AI assistance:
 
-Solution implemented:
+- Missing Jinja2 dependency
+- Incorrect template paths
+- Static file serving issues
+- Local and production API URL differences
 
-- Updated FastAPI template paths
-- Configured StaticFiles correctly
-- Served frontend through FastAPI
+Changes I made after validation:
 
----
-
-## 3. Testing
-
-AI assistance helped create and validate:
-
-- Pytest test cases
-- API endpoint testing
-- Response validation
-
-Final test result: 4 passed
+- Added required dependencies to requirements.txt
+- Updated FastAPI template configuration
+- Fixed StaticFiles path handling using absolute paths
+- Configured frontend serving through FastAPI
+- Tested the deployed application manually
 
 ---
 
-## 4. Documentation
+# 3. Testing
 
-AI was used for:
+AI assistance was used for:
 
-- Improving README structure
-- Creating setup instructions
+- Creating initial pytest test cases
+- Suggesting API testing approaches
+- Debugging import and path issues
+
+Validation performed by me:
+
+- Ran the test suite locally
+- Verified API responses
+- Checked CRUD operations
+- Tested deployed application behavior
+
+Final test result:
+4 tests passed successfully
+
+---
+
+# 4. Documentation
+
+AI assistance was used for:
+
+- Improving README formatting
+- Organizing installation steps
 - Documenting API endpoints
-- Preparing project documentation
+- Creating project explanations
+
+I reviewed and modified the documentation to match the final implementation.
+
+---
+
+# AI Suggestions Not Used
+
+Some AI suggestions were considered but not implemented:
+
+## Database Integration
+
+Suggestion:
+- Use SQLite/PostgreSQL instead of JSON storage
+
+Reason not used:
+- The assignment allowed local JSON storage.
+- A database was unnecessary for the scope of this project.
+
+## User Authentication
+
+Suggestion:
+- Add login and user management
+
+Reason not used:
+- Authentication was outside the assignment requirements.
+- The focus was on expense management APIs.
+
+## Docker Deployment
+
+Suggestion:
+- Containerize the application using Docker
+
+Reason not used:
+- Docker was optional and not required for submission.
+- Render deployment was sufficient.
 
 ---
 
@@ -66,10 +127,10 @@ AI was used for:
 
 FastAPI was selected because:
 
+- Automatic Swagger/OpenAPI documentation
 - High performance
-- Automatic Swagger documentation
-- Simple API development
-- Easy frontend integration
+- Simple REST API development
+- Easy integration with frontend templates
 
 ---
 
@@ -77,9 +138,9 @@ FastAPI was selected because:
 
 JSON file storage was selected because:
 
-- Lightweight implementation
 - No database setup required
-- Suitable for a small expense tracking application
+- Lightweight and easy to maintain
+- Suitable for a small-scale expense tracker
 
 ---
 
@@ -87,18 +148,19 @@ JSON file storage was selected because:
 
 | Challenge | Solution |
 |---|---|
-| Frontend not loading after deployment | Fixed FastAPI template/static paths |
-| Deployment path errors | Updated directory configuration |
-| API testing issues | Added pytest test suite |
-| Git deployment conflicts | Rebased changes before pushing |
+| Missing deployment dependency | Added required packages to requirements.txt |
+| Frontend not loading on Render | Fixed template and static file paths |
+| Local and deployed API URLs differed | Added environment-based API URL handling |
+| Pytest import errors | Fixed project path configuration |
+| Git deployment conflicts | Synced changes using Git rebase |
 
 ---
 
 # Final Status
 
-✅ FastAPI backend working  
-✅ Frontend integrated  
-✅ Swagger documentation available  
+✅ FastAPI REST API implemented  
+✅ Frontend integrated with backend  
+✅ JSON-based expense storage working  
+✅ Swagger API documentation available  
 ✅ Render deployment successful  
 ✅ Automated tests passing  
-
