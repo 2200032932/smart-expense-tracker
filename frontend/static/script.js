@@ -1,4 +1,6 @@
-const API_URL = "http://127.0.0.1:8000/api/expenses";
+const API_URL = window.location.hostname === "localhost"
+    ? "http://127.0.0.1:8000"
+    : "https://smart-expense-tracker-pb1t.onrender.com";
 
 const expenseForm = document.getElementById("expenseForm");
 const expenseList = document.getElementById("expenseList");
